@@ -139,3 +139,109 @@ docker start server-blr
 ```text
 INFO 1 --- [   scheduling-1] c.d.f.service.HealthMonitorService     : Server server-blr has RECOVERED.
 ```
+
+<img width="1610" height="963" alt="Screenshot 2026-04-06 152017" src="https://github.com/user-attachments/assets/4b662a73-8b0f-4a9f-85e0-8540ecff3c36" />
+
+
+<img width="1432" height="927" alt="Screenshot 2026-04-06 152023" src="https://github.com/user-attachments/assets/5d4d50b7-3093-41c8-b873-4f19e0ee1540" />
+
+
+<img width="1919" height="908" alt="Screenshot 2026-04-06 152112" src="https://github.com/user-attachments/assets/d7489bec-b187-418f-b163-a69a08967b95" />
+
+
+<img width="1916" height="837" alt="Screenshot 2026-04-06 152120" src="https://github.com/user-attachments/assets/9a993e67-e991-4ef8-a1f4-45093af954d2" />
+
+
+<img width="1918" height="883" alt="Screenshot 2026-04-06 152126" src="https://github.com/user-attachments/assets/6e6b73ad-20d0-46e5-a9ba-1f491eac61f7" />
+
+
+<img width="1919" height="864" alt="Screenshot 2026-04-06 152133" src="https://github.com/user-attachments/assets/ec66a2eb-8c84-41d6-9b30-bce4ae065f3e" />
+
+
+<img width="1893" height="953" alt="Screenshot 2026-04-06 152140" src="https://github.com/user-attachments/assets/42c3ebe4-02f6-4195-8613-68688620b678" />
+
+
+<img width="1879" height="950" alt="Screenshot 2026-04-06 152147" src="https://github.com/user-attachments/assets/1b261b2e-73de-4ee2-9d53-9852fd436f14" />
+
+
+
+<img width="1919" height="976" alt="Screenshot 2026-04-06 152156" src="https://github.com/user-attachments/assets/9faec28d-47e3-4e2f-92dd-eb36346e9cb5" />
+
+
+
+<img width="1894" height="972" alt="Screenshot 2026-04-06 152202" src="https://github.com/user-attachments/assets/15db9361-7251-43e7-9193-5f362e0b332f" />
+
+
+<img width="1889" height="983" alt="Screenshot 2026-04-06 152209" src="https://github.com/user-attachments/assets/3aefaea1-8b62-4dcb-a2ee-ab46b075a592" />
+
+
+<img width="1919" height="977" alt="Screenshot 2026-04-06 152215" src="https://github.com/user-attachments/assets/0f9d8352-e1da-4d9d-b129-4898bfba3786" />
+
+
+<img width="1919" height="956" alt="Screenshot 2026-04-06 152226" src="https://github.com/user-attachments/assets/f01a181a-1676-4507-b70f-03bcedcb9920" />
+
+
+<img width="1917" height="986" alt="Screenshot 2026-04-06 152237" src="https://github.com/user-attachments/assets/0093d6da-118a-4523-8228-4269f24f4cb8" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
